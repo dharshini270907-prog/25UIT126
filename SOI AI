@@ -28,7 +28,7 @@
     },
     {
       "cell_type": "code",
-      "execution_count": 6,
+      "execution_count": null,
       "metadata": {
         "colab": {
           "base_uri": "https://localhost:8080/",
@@ -127,7 +127,7 @@
         "id": "2OzT9f_POf2g",
         "outputId": "b89f2f6b-8a2e-45ec-d655-f32bb8fc3014"
       },
-      "execution_count": 7,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -189,7 +189,7 @@
         "id": "bOjuxN3bOjJx",
         "outputId": "0a1b80c3-cb9e-4c7b-f281-716971b6ba12"
       },
-      "execution_count": 8,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -251,7 +251,7 @@
         "id": "GEImrr5WOovT",
         "outputId": "0c4bc508-0650-4f30-d4a7-b0ca5866a7ed"
       },
-      "execution_count": 9,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
